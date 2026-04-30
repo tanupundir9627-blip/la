@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxeAura Jewelry - Discover timeless elegance with our handcrafted diamond rings, gold necklaces, bracelets, and earrings. Premium luxury jewelry for every occasion.">
+  <title>LuxeAura Jewelry | Timeless Elegance, Crafted for You</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <div class="nav-icon" id="searchToggle" title="Search"><i class="fas fa-search"></i></div>
+        <a href="shop.html" class="nav-icon" title="Wishlist"><i class="fas fa-heart"></i><span class="nav-badge wishlist-count">0</span></a>
+        <a href="cart.html" class="nav-icon" title="Cart"><i class="fas fa-shopping-bag"></i><span class="nav-badge cart-count">0</span></a>
+      </div>
+      <div class="mobile-toggle" id="mobileToggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-wrapper">
+      <div class="search-input-group">
+        <input type="text" id="searchInput" placeholder="Search for jewelry...">
+        <span class="search-close" id="searchClose"><i class="fas fa-times"></i></span>
+      </div>
+      <div class="search-suggestions">
+        <h4>Popular Searches</h4>
+        <ul>
+          <li><a href="shop.html?q=diamond+ring">Diamond Rings</a></li>
+          <li><a href="shop.html?q=gold+necklace">Gold Necklaces</a></li>
+          <li><a href="shop.html?q=pearl+earrings">Pearl Earrings</a></li>
+          <li><a href="shop.html?q=bracelet">Tennis Bracelets</a></li>
+          <li><a href="shop.html?q=engagement">Engagement Rings</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-slider">
+      <div class="hero-slide active">
+        <div class="hero-slide-bg" style="background-image: url('images/hero-banner.png')"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle">New Collection 2026</span>
+          <h1 class="hero-title">Timeless <em>Elegance</em>, Crafted for You</h1>
+          <p class="hero-desc">Discover exquisite handcrafted jewelry that celebrates life's most precious moments with unmatched beauty and brilliance.</p>
+          <div class="hero-buttons">
+            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+            <a href="#collections" class="btn btn-outline">Explore Collections</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="hero-slide-bg" style="background-image: url('images/hero-ring.png')"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle">Signature Diamond</span>
+          <h1 class="hero-title">Brilliance Beyond <em>Compare</em></h1>
+          <p class="hero-desc">Each diamond is hand-selected for its exceptional fire, brilliance, and scintillation — a testament to nature's artistry.</p>
+          <div class="hero-buttons">
+            <a href="shop.html" class="btn btn-primary">View Collection</a>
+            <a href="about.html" class="btn btn-outline">Our Craft</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-slide">
+        <div class="hero-slide-bg" style="background-image: url('images/hero-necklace.png')"></div>
+        <div class="hero-content">
+          <span class="hero-subtitle">Gifting Moments</span>
+          <h1 class="hero-title">Celebrate <em>Love</em> & Legacy</h1>
+          <p class="hero-desc">From engagements to anniversaries, find the perfect piece to mark life's most unforgettable chapters.</p>
+          <div class="hero-buttons">
+            <a href="shop.html" class="btn btn-primary">Gift Guide</a>
+            <a href="contact.html" class="btn btn-outline">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots">
+      <span class="hero-dot active" data-slide="0"></span>
+      <span class="hero-dot" data-slide="1"></span>
+      <span class="hero-dot" data-slide="2"></span>
+    </div>
+    <div class="hero-scroll"><span>Scroll</span><div class="hero-scroll-line"></div></div>
+  </section>
+
+  <!-- Featured Collections -->
+  <section class="section" id="collections">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Our Collections</span>
+        <h2 class="section-title">Curated for Every Occasion</h2>
+        <p class="section-desc">From dazzling diamonds to elegant gold pieces, explore collections designed to celebrate life's most precious moments.</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="categories-grid">
+        <a href="shop.html?cat=rings" class="category-card fade-in">
+          <img src="images/hero-ring.png" alt="Diamond Rings Collection">
+          <div class="category-overlay">
+            <h3>Rings</h3>
+            <span>48 Pieces</span>
+          </div>
+        </a>
+        <a href="shop.html?cat=necklaces" class="category-card fade-in">
+          <img src="images/hero-necklace.png" alt="Gold Necklaces Collection">
+          <div class="category-overlay">
+            <h3>Necklaces</h3>
+            <span>36 Pieces</span>
+          </div>
+        </a>
+        <a href="shop.html?cat=earrings" class="category-card fade-in">
+          <img src="images/product-earrings.png" alt="Earrings Collection">
+          <div class="category-overlay">
+            <h3>Earrings</h3>
+            <span>42 Pieces</span>
+          </div>
+        </a>
+        <a href="shop.html?cat=bracelets" class="category-card fade-in">
+          <img src="images/hero-bracelet.png" alt="Bracelets Collection">
+          <div class="category-overlay">
+            <h3>Bracelets</h3>
+            <span>28 Pieces</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section bg-cream" id="featured">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Best Sellers</span>
+        <h2 class="section-title">Most Loved Pieces</h2>
+        <p class="section-desc">Discover the pieces our customers can't stop talking about — timeless designs that have become instant classics.</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="products-grid" id="featuredProducts">
+        <!-- Products dynamically loaded via JS -->
+      </div>
+      <div style="text-align:center; margin-top:50px;" class="fade-in">
+        <a href="shop.html" class="btn btn-outline">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emotional Banner -->
+  <section style="padding:80px 0; background: linear-gradient(135deg, var(--cream) 0%, var(--blush) 100%); text-align:center;">
+    <div class="container fade-in">
+      <span class="section-label">For Every Special Moment</span>
+      <h2 class="section-title" style="margin-bottom:24px;">Make Memories Shine Forever</h2>
+      <p class="section-desc" style="margin-bottom:40px;">Whether it's an engagement, anniversary, birthday, or just because — every piece tells a story of love, devotion, and beauty.</p>
+      <div style="display:flex; justify-content:center; gap:40px; flex-wrap:wrap;">
+        <div style="text-align:center;">
+          <div style="font-size:2.2rem; color:var(--gold); margin-bottom:8px;">💍</div>
+          <div style="font-weight:500; font-size:0.9rem;">Engagements</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="font-size:2.2rem; color:var(--gold); margin-bottom:8px;">💝</div>
+          <div style="font-weight:500; font-size:0.9rem;">Anniversaries</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="font-size:2.2rem; color:var(--gold); margin-bottom:8px;">🎂</div>
+          <div style="font-weight:500; font-size:0.9rem;">Birthdays</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="font-size:2.2rem; color:var(--gold); margin-bottom:8px;">🎄</div>
+          <div style="font-weight:500; font-size:0.9rem;">Holidays</div>
+        </div>
+        <div style="text-align:center;">
+          <div style="font-size:2.2rem; color:var(--gold); margin-bottom:8px;">👰</div>
+          <div style="font-weight:500; font-size:0.9rem;">Weddings</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-desc">Hear from those who have experienced the LuxeAura difference — exceptional quality, craftsmanship, and service.</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="testimonials-slider fade-in">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The diamond ring I received exceeded all my expectations. The craftsmanship is impeccable, and the sparkle is absolutely breathtaking. My fiancée was speechless!"</p>
+            <div class="testimonial-author">
+              <div><div class="testimonial-name">James Anderson</div><div class="testimonial-role">Engagement Ring</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I've been a loyal customer for years. Every piece from LuxeAura tells a story of elegance and attention to detail. The gold necklace I bought is my everyday treasure."</p>
+            <div class="testimonial-author">
+              <div><div class="testimonial-name">Sarah Mitchell</div><div class="testimonial-role">Gold Necklace</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The personalized service was outstanding. They helped me design a custom bracelet for my wife's anniversary. She absolutely adores it — a masterpiece!"</p>
+            <div class="testimonial-author">
+              <div><div class="testimonial-name">Michael Chen</div><div class="testimonial-role">Custom Bracelet</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"From browsing online to receiving my pearl earrings, the entire experience was luxurious. The packaging alone made me feel like royalty. Highly recommend!"</p>
+            <div class="testimonial-author">
+              <div><div class="testimonial-name">Emily Roberts</div><div class="testimonial-role">Pearl Earrings</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The platinum ring I purchased is a true work of art. The quality of the gemstones and the precision of the setting is extraordinary. Simply the best."</p>
+            <div class="testimonial-author">
+              <div><div class="testimonial-name">David Thompson</div><div class="testimonial-role">Platinum Ring</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"LuxeAura made my 25th anniversary unforgettable. The diamond pendant they recommended was perfect — my wife was moved to tears. Thank you for this beautiful memory!"</p>
+            <div class="testimonial-author">
+              <div><div class="testimonial-name">Robert Williams</div><div class="testimonial-role">Diamond Pendant</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-nav">
+        <button id="prevTestimonial"><i class="fas fa-arrow-left"></i></button>
+        <button id="nextTestimonial"><i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Gallery -->
+  <section class="section bg-ivory" id="gallery" style="padding-bottom: 0;">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">@LuxeAuraJewelry</span>
+        <h2 class="section-title">Follow Our Journey</h2>
+        <p class="section-desc">Get inspired by the latest styles and behind-the-scenes moments from our world of luxury.</p>
+        <div class="section-divider"></div>
+      </div>
+    </div>
+    <div class="insta-grid">
+      <div class="insta-item"><img src="images/hero-ring.png" alt="Instagram"></div>
+      <div class="insta-item"><img src="images/hero-necklace.png" alt="Instagram"></div>
+      <div class="insta-item"><img src="images/product-earrings.png" alt="Instagram"></div>
+      <div class="insta-item"><img src="images/hero-bracelet.png" alt="Instagram"></div>
+      <div class="insta-item"><img src="images/hero-banner.png" alt="Instagram"></div>
+      <div class="insta-item"><img src="images/artisan-workshop.png" alt="Instagram"></div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <span class="section-label">Stay Connected</span>
+      <h2 class="section-title" style="font-size:2.2rem;">Join the LuxeAura Family</h2>
+      <p class="section-desc">Subscribe for exclusive access to new collections, special offers, and styling inspiration delivered straight to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+          <p>Crafting timeless beauty since 2010. Each piece is a testament to our commitment to exceptional quality, ethical sourcing, and the art of fine jewelry making.</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="shop.html">Shop All</a></li>
+            <li><a href="shop.html?cat=rings">Rings</a></li>
+            <li><a href="shop.html?cat=necklaces">Necklaces</a></li>
+            <li><a href="shop.html?cat=earrings">Earrings</a></li>
+            <li><a href="shop.html?cat=bracelets">Bracelets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="about.html#values">Our Values</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Ring Size Guide</a></li>
+            <li><a href="#">Jewelry Care</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 LuxeAura Jewelry. All rights reserved.</p>
+        <div class="payment-icons">
+          <span class="payment-icon"><i class="fab fa-cc-visa"></i> Visa</span>
+          <span class="payment-icon"><i class="fab fa-cc-mastercard"></i> Mastercard</span>
+          <span class="payment-icon"><i class="fab fa-cc-amex"></i> Amex</span>
+          <span class="payment-icon"><i class="fab fa-cc-paypal"></i> PayPal</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"><span class="toast-icon"><i class="fas fa-check-circle"></i></span><span id="toastMessage"></span></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

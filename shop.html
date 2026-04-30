@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shop LuxeAura Jewelry's exquisite collection of rings, necklaces, earrings and bracelets. Premium handcrafted jewelry in gold, silver, and platinum.">
+    <title>Shop | LuxeAura Jewelry</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="nav-icon" id="searchToggle" title="Search"><i class="fas fa-search"></i></div>
+                <a href="shop.html" class="nav-icon" title="Wishlist"><i class="fas fa-heart"></i><span
+                        class="nav-badge wishlist-count">0</span></a>
+                <a href="cart.html" class="nav-icon" title="Cart"><i class="fas fa-shopping-bag"></i><span
+                        class="nav-badge cart-count">0</span></a>
+            </div>
+            <div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-wrapper">
+            <div class="search-input-group">
+                <input type="text" id="searchInput" placeholder="Search for jewelry...">
+                <span class="search-close" id="searchClose"><i class="fas fa-times"></i></span>
+            </div>
+            <div class="search-suggestions">
+                <h4>Popular Searches</h4>
+                <ul>
+                    <li><a href="shop.html?q=diamond+ring">Diamond Rings</a></li>
+                    <li><a href="shop.html?q=gold+necklace">Gold Necklaces</a></li>
+                    <li><a href="shop.html?q=pearl+earrings">Pearl Earrings</a></li>
+                    <li><a href="shop.html?q=bracelet">Tennis Bracelets</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span>Shop</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shop Section -->
+    <section class="section">
+        <div class="container">
+            <div style="margin-bottom:20px;">
+                <button class="btn btn-outline" id="mobileFilterBtn" style="display:none;"
+                    onclick="document.querySelector('.shop-sidebar').classList.toggle('open')">
+                    <i class="fas fa-filter"></i> Filters
+                </button>
+            </div>
+            <div class="shop-layout">
+                <!-- Sidebar Filters -->
+                <aside class="shop-sidebar" id="shopSidebar">
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <label><input type="checkbox" value="rings" class="filter-cat"> Rings</label>
+                        <label><input type="checkbox" value="necklaces" class="filter-cat"> Necklaces</label>
+                        <label><input type="checkbox" value="earrings" class="filter-cat"> Earrings</label>
+                        <label><input type="checkbox" value="bracelets" class="filter-cat"> Bracelets</label>
+                    </div>
+                    <div class="filter-group">
+                        <h4>Price Range</h4>
+                        <label><input type="checkbox" value="0-500" class="filter-price"> Under $500</label>
+                        <label><input type="checkbox" value="500-1000" class="filter-price"> $500 – $1,000</label>
+                        <label><input type="checkbox" value="1000-3000" class="filter-price"> $1,000 – $3,000</label>
+                        <label><input type="checkbox" value="3000-99999" class="filter-price"> $3,000+</label>
+                    </div>
+                    <div class="filter-group">
+                        <h4>Metal Type</h4>
+                        <label><input type="checkbox" value="gold" class="filter-metal"> Gold</label>
+                        <label><input type="checkbox" value="silver" class="filter-metal"> Silver</label>
+                        <label><input type="checkbox" value="platinum" class="filter-metal"> Platinum</label>
+                        <label><input type="checkbox" value="rose-gold" class="filter-metal"> Rose Gold</label>
+                    </div>
+                    <div class="filter-group">
+                        <h4>Stone Type</h4>
+                        <label><input type="checkbox" value="diamond" class="filter-stone"> Diamond</label>
+                        <label><input type="checkbox" value="pearl" class="filter-stone"> Pearl</label>
+                        <label><input type="checkbox" value="sapphire" class="filter-stone"> Sapphire</label>
+                        <label><input type="checkbox" value="emerald" class="filter-stone"> Emerald</label>
+                        <label><input type="checkbox" value="ruby" class="filter-stone"> Ruby</label>
+                    </div>
+                    <button class="btn btn-dark" style="width:100%; margin-top:10px;" id="clearFilters">Clear All
+                        Filters</button>
+                </aside>
+
+                <!-- Products -->
+                <div>
+                    <div class="shop-top">
+                        <span class="results" id="resultsCount">Showing 12 products</span>
+                        <select id="sortSelect">
+                            <option value="featured">Sort by: Featured</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="newest">Newest First</option>
+                            <option value="rating">Top Rated</option>
+                        </select>
+                    </div>
+                    <div class="products-grid" id="shopProducts">
+                        <!-- Products loaded by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+                    <p>Crafting timeless beauty since 2010. Each piece is a testament to our commitment to exceptional
+                        quality, ethical sourcing, and the art of fine jewelry making.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="shop.html?cat=rings">Rings</a></li>
+                        <li><a href="shop.html?cat=necklaces">Necklaces</a></li>
+                        <li><a href="shop.html?cat=earrings">Earrings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Ring Size Guide</a></li>
+                        <li><a href="#">Jewelry Care</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeAura Jewelry. All rights reserved.</p>
+                <div class="payment-icons">
+                    <span class="payment-icon"><i class="fab fa-cc-visa"></i> Visa</span>
+                    <span class="payment-icon"><i class="fab fa-cc-mastercard"></i> Mastercard</span>
+                    <span class="payment-icon"><i class="fab fa-cc-amex"></i> Amex</span>
+                    <span class="payment-icon"><i class="fab fa-cc-paypal"></i> PayPal</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <div class="toast" id="toast"><span class="toast-icon"><i class="fas fa-check-circle"></i></span><span
+            id="toastMessage"></span></div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

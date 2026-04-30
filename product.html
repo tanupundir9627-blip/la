@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="View product details at LuxeAura Jewelry. Explore our handcrafted luxury jewelry pieces with detailed descriptions, materials, and customer reviews.">
+    <title>Product Detail | LuxeAura Jewelry</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="nav-icon" id="searchToggle" title="Search"><i class="fas fa-search"></i></div>
+                <a href="shop.html" class="nav-icon" title="Wishlist"><i class="fas fa-heart"></i><span
+                        class="nav-badge wishlist-count">0</span></a>
+                <a href="cart.html" class="nav-icon" title="Cart"><i class="fas fa-shopping-bag"></i><span
+                        class="nav-badge cart-count">0</span></a>
+            </div>
+            <div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-wrapper">
+            <div class="search-input-group">
+                <input type="text" id="searchInput" placeholder="Search for jewelry...">
+                <span class="search-close" id="searchClose"><i class="fas fa-times"></i></span>
+            </div>
+            <div class="search-suggestions">
+                <h4>Popular Searches</h4>
+                <ul>
+                    <li><a href="shop.html?q=diamond+ring">Diamond Rings</a></li>
+                    <li><a href="shop.html?q=gold+necklace">Gold Necklaces</a></li>
+                    <li><a href="shop.html?q=pearl+earrings">Pearl Earrings</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <a href="shop.html">Shop</a> <span>/</span> <span
+                    id="breadcrumbProduct">Product</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail -->
+    <section class="section">
+        <div class="container">
+            <div class="product-detail">
+                <!-- Gallery -->
+                <div class="product-gallery">
+                    <div class="gallery-main" id="galleryMain">
+                        <img src="images/hero-ring.png" alt="Product" id="mainImage">
+                    </div>
+                    <div class="gallery-thumbs" id="galleryThumbs">
+                        <div class="gallery-thumb active" data-img="images/hero-ring.png">
+                            <img src="images/hero-ring.png" alt="Thumb 1">
+                        </div>
+                        <div class="gallery-thumb" data-img="images/hero-necklace.png">
+                            <img src="images/hero-necklace.png" alt="Thumb 2">
+                        </div>
+                        <div class="gallery-thumb" data-img="images/hero-bracelet.png">
+                            <img src="images/hero-bracelet.png" alt="Thumb 3">
+                        </div>
+                        <div class="gallery-thumb" data-img="images/product-earrings.png">
+                            <img src="images/product-earrings.png" alt="Thumb 4">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="product-detail-info" id="productInfo">
+                    <span class="product-category">Rings Collection</span>
+                    <h1 id="detailName">Celestial Diamond Solitaire Ring</h1>
+                    <div class="product-rating" style="margin-bottom:16px;">
+                        <span class="stars">★★★★★</span>
+                        <span class="count">(128 reviews)</span>
+                    </div>
+                    <div class="detail-price">
+                        $2,450 <span class="original">$2,900</span>
+                    </div>
+                    <p class="detail-desc">
+                        A breathtaking solitaire ring featuring a brilliant-cut 1.2-carat diamond set in 18K white gold.
+                        The timeless design captures the essence of eternal love with exceptional sparkle and fire.
+                        Hand-finished by our master artisans to ensure perfection in every facet.
+                    </p>
+                    <div class="detail-options">
+                        <h4>Select Size</h4>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="5">5</button>
+                            <button class="size-btn" data-size="6">6</button>
+                            <button class="size-btn active" data-size="7">7</button>
+                            <button class="size-btn" data-size="8">8</button>
+                            <button class="size-btn" data-size="9">9</button>
+                        </div>
+                        <h4>Materials</h4>
+                        <div class="material-tags">
+                            <span class="material-tag">18K White Gold</span>
+                            <span class="material-tag">Natural Diamond</span>
+                            <span class="material-tag">VS1 Clarity</span>
+                            <span class="material-tag">F Color</span>
+                        </div>
+                    </div>
+                    <div class="detail-actions">
+                        <button class="btn btn-primary" id="addToCartDetail">
+                            <i class="fas fa-shopping-bag"></i> Add to Cart
+                        </button>
+                        <button class="detail-wishlist-btn" id="addToWishlistDetail">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="detail-meta">
+                        <p><strong>SKU:</strong> LA-DR-2026-001</p>
+                        <p><strong>Category:</strong> Rings</p>
+                        <p><strong>Metal:</strong> 18K White Gold</p>
+                        <p><strong>Stone:</strong> Natural Diamond, 1.2 ct</p>
+                        <p><strong>Shipping:</strong> Free insured shipping worldwide</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Section -->
+            <div class="reviews-section">
+                <div class="reviews-header">
+                    <h2>Customer Reviews</h2>
+                    <button class="btn btn-outline">Write a Review</button>
+                </div>
+                <div class="review-card">
+                    <div class="review-top">
+                        <span class="review-author">Jennifer K.</span>
+                        <span class="review-date">February 14, 2026</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">Absolutely stunning ring! My fiancé proposed with this and it exceeded all
+                        our expectations. The diamond sparkles beautifully in any light. The craftsmanship is impeccable
+                        — you can tell it's handmade with great care.</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-top">
+                        <span class="review-author">Michael T.</span>
+                        <span class="review-date">January 28, 2026</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">The quality is outstanding. I compared this to rings twice the price at other
+                        jewelers and LuxeAura's craftsmanship is superior. The packaging was beautiful too — felt like
+                        opening a treasure chest!</p>
+                </div>
+                <div class="review-card">
+                    <div class="review-top">
+                        <span class="review-author">Amanda R.</span>
+                        <span class="review-date">January 15, 2026</span>
+                    </div>
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">Beautiful ring with exceptional brilliance. Only reason for 4 stars is sizing
+                        was slightly off, but customer service was amazing and got it adjusted quickly. Highly
+                        recommend!</p>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <div style="margin-top:80px;">
+                <div class="section-header fade-in">
+                    <span class="section-label">You May Also Like</span>
+                    <h2 class="section-title">Related Products</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="products-grid" id="relatedProducts">
+                    <!-- Loaded by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+                    <p>Crafting timeless beauty since 2010. Each piece is a testament to our commitment to exceptional
+                        quality and ethical sourcing.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="shop.html?cat=rings">Rings</a></li>
+                        <li><a href="shop.html?cat=necklaces">Necklaces</a></li>
+                        <li><a href="shop.html?cat=earrings">Earrings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Ring Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeAura Jewelry. All rights reserved.</p>
+                <div class="payment-icons">
+                    <span class="payment-icon"><i class="fab fa-cc-visa"></i> Visa</span>
+                    <span class="payment-icon"><i class="fab fa-cc-mastercard"></i> Mastercard</span>
+                    <span class="payment-icon"><i class="fab fa-cc-amex"></i> Amex</span>
+                    <span class="payment-icon"><i class="fab fa-cc-paypal"></i> PayPal</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <div class="toast" id="toast"><span class="toast-icon"><i class="fas fa-check-circle"></i></span><span
+            id="toastMessage"></span></div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

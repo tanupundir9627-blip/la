@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact LuxeAura Jewelry. Get in touch with our team for inquiries about our luxury jewelry collections, custom designs, or customer support.">
+    <title>Contact Us | LuxeAura Jewelry</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <div class="nav-icon" id="searchToggle" title="Search"><i class="fas fa-search"></i></div>
+                <a href="shop.html" class="nav-icon" title="Wishlist"><i class="fas fa-heart"></i><span
+                        class="nav-badge wishlist-count">0</span></a>
+                <a href="cart.html" class="nav-icon" title="Cart"><i class="fas fa-shopping-bag"></i><span
+                        class="nav-badge cart-count">0</span></a>
+            </div>
+            <div class="mobile-toggle" id="mobileToggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-wrapper">
+            <div class="search-input-group">
+                <input type="text" id="searchInput" placeholder="Search for jewelry...">
+                <span class="search-close" id="searchClose"><i class="fas fa-times"></i></span>
+            </div>
+            <div class="search-suggestions">
+                <h4>Popular Searches</h4>
+                <ul>
+                    <li><a href="shop.html?q=diamond+ring">Diamond Rings</a></li>
+                    <li><a href="shop.html?q=gold+necklace">Gold Necklaces</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Contact</span></div>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="font-size:1.8rem; margin-bottom:8px;">Get in Touch</h2>
+                    <p style="color:var(--gray); margin-bottom:30px;">We'd love to hear from you. Fill out the form
+                        below and our team will get back to you within 24 hours.</p>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Full Name</label>
+                                <input type="text" id="contactName" placeholder="Your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address</label>
+                                <input type="email" id="contactEmail" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" placeholder="How can we help?">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" placeholder="Tell us more about your inquiry..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send
+                            Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <div class="contact-info-card">
+                        <h4><i class="fas fa-map-marker-alt" style="color:var(--gold); margin-right:10px;"></i> Visit
+                            Our Boutique</h4>
+                        <p>123 Luxury Lane, Fifth Avenue<br>New York, NY 10022<br>United States</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <h4><i class="fas fa-phone" style="color:var(--gold); margin-right:10px;"></i> Call Us</h4>
+                        <p>+1 (212) 555-LUXE (5893)<br>Mon–Sat: 10AM – 7PM EST<br>Sunday: 12PM – 5PM EST</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <h4><i class="fas fa-envelope" style="color:var(--gold); margin-right:10px;"></i> Email Us</h4>
+                        <p>hello@luxeaura.com<br>support@luxeaura.com</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <h4><i class="fas fa-share-alt" style="color:var(--gold); margin-right:10px;"></i> Follow Us
+                        </h4>
+                        <div class="footer-social" style="margin-top:12px;">
+                            <a href="#" style="border-color:var(--beige); color:var(--charcoal);"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="#" style="border-color:var(--beige); color:var(--charcoal);"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="#" style="border-color:var(--beige); color:var(--charcoal);"><i
+                                    class="fab fa-pinterest-p"></i></a>
+                            <a href="#" style="border-color:var(--beige); color:var(--charcoal);"><i
+                                    class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="contact-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.9!2d-73.97!3d40.76!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2zNDDCsDQ1JzM2LjAiTiA3M8KwNTgnMTIuMCJX!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">Luxe<span>Aura</span></a>
+                    <p>Crafting timeless beauty since 2010. Each piece is a testament to our commitment to exceptional
+                        quality and ethical sourcing.</p>
+                    <div class="footer-social"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i
+                                class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-pinterest-p"></i></a><a
+                            href="#"><i class="fab fa-twitter"></i></a></div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="shop.html?cat=rings">Rings</a></li>
+                        <li><a href="shop.html?cat=necklaces">Necklaces</a></li>
+                        <li><a href="shop.html?cat=earrings">Earrings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Ring Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeAura Jewelry. All rights reserved.</p>
+                <div class="payment-icons"><span class="payment-icon"><i class="fab fa-cc-visa"></i> Visa</span><span
+                        class="payment-icon"><i class="fab fa-cc-mastercard"></i> Mastercard</span><span
+                        class="payment-icon"><i class="fab fa-cc-amex"></i> Amex</span><span class="payment-icon"><i
+                            class="fab fa-cc-paypal"></i> PayPal</span></div>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+    <div class="toast" id="toast"><span class="toast-icon"><i class="fas fa-check-circle"></i></span><span
+            id="toastMessage"></span></div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
